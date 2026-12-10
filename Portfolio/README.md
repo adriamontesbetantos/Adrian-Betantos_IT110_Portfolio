@@ -21,16 +21,17 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 
 ## Links
 - GitHub Repository: https://github.com/adriamontesbetantos/IT110_PORTFOLIO  
-- Live Site (GitHub Pages): https://adriamontesbetantos.github.io/IT110_PORTFOLIO/Portfolio/ 
+- Live Site (GitHub Pages): https://adriamontesbetantos.github.io/IT110_PORTFOLIO/Portfolio/
+
 
 ## Screenshots
-**Desktop**
 
-![Desktop view of the portfolio](Desktop view.png)
+### Desktop
+![Desktop view of the portfolio](DESKTOP%20&%20MOBILE%20VIEW/Desktop%20view.jpg)
 
-**Mobile**
+### Mobile
+![Mobile view of the portfolio](DESKTOP%20&%20MOBILE%20VIEW/Mobile%20view.jpg)
 
-![Mobile view of the portfolio](mobile view.png)
 
 ## How to add a project
 Open `data/portfolio.json`, add another object to the `projects` array (title, description, image, imageAlt, technologies, link), save, and refresh. No HTML or JavaScript changes are needed.
