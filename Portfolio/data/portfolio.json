@@ -1,0 +1,181 @@
+{
+  "personalInfo": {
+    "fullName": "Adrian M. Betantos",
+    "role": "BSIT Student & Aspiring Web Developer",
+    "tagline": "I build web apps, databases, and C programs.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Adrian M. Betantos",
+    "ctaText": "View Projects",
+    "ctaLink": "#projects",
+    "email": "adrianmontesbetantos@gmail.com",
+    "phone": "+63 951 039 1207",
+    "phoneLink": "+639510391207",
+    "about": [
+      "I am a second-year BSIT student at Caraga State University from Butuan City.",
+      "I enjoy building web apps, working with databases, and writing C programs that solve small, real problems."
+    ],
+    "interests": [
+      "Web development",
+      "Databases and REST APIs",
+      "C programming",
+      "Networking basics"
+    ],
+    "goals": "I want to grow into a web developer who builds reliable, easy-to-use applications.",
+    "secondaryCtaText": "Contact Me",
+    "secondaryCtaLink": "#contact"
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/adriamontesbetantos"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adrian-betantos-373073455/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/adrianbetantos"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend & Database",
+      "items": [
+        "PHP",
+        "MySQL",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Programming & Tools",
+      "items": [
+        "C Programming",
+        {
+          "name": "Git & GitHub",
+          "url": "https://github.com/adriamontesbetantos"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "BS Information Technology",
+      "dates": "2025 – Present",
+      "description": "Studying web development, databases, networking, and programming fundamentals."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "High School",
+      "dates": "2019 – 2025",
+      "description": "Completed junior and senior high school, building a strong foundation in computer literacy, logical problem-solving, and academic fundamentals."
+    },
+    {
+      "institution": "Butuan Central Elementary School",
+      "program": "Elementary",
+      "dates": "2013 – 2019",
+      "description": "Completed primary education and developed foundational skills in mathematics, communication, and basic computer usage."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Records REST API",
+      "description": "A class project that stores and manages student records through REST API endpoints backed by a MySQL database.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Placeholder image for the Student Records REST API project",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "XAMPP",
+        "Postman"
+      ],
+      "tagImages": {
+        "PHP": {
+          "src": "images/php.jpg",
+          "alt": "PHP code used in the Student Records REST API"
+        },
+        "MySQL": {
+          "src": "images/mysql.jpg",
+          "alt": "MySQL database tables storing the student records"
+        },
+        "XAMPP": {
+          "src": "images/xampp.jpg",
+          "alt": "XAMPP control panel running Apache and MySQL"
+        },
+        "Postman": {
+          "src": "images/postman.jpg",
+          "alt": "Postman testing the Student Records API endpoints"
+        }
+      },
+      "link": "https://github.com/adriamontesbetantos/IT110_PORTFOLIO/tree/main/api",
+      "highlights": [
+        "CRUD endpoints for creating, reading, updating, and deleting student records",
+        "Data stored in MySQL and served locally through XAMPP",
+        "Every endpoint tested with Postman"
+      ]
+    },
+    {
+      "title": "Interactive JavaScript Calculator",
+      "description": "A functional web-based calculator built with vanilla HTML, CSS, and JavaScript featuring basic arithmetic operations, decimal support, clear functionality, and division-by-zero error handling.",
+      "image": "images/calc-default.jpg",
+      "imageAlt": "Placeholder image for the Interactive JavaScript Calculator project",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/adriamontesbetantos/IT110_PORTFOLIO/tree/main/Calculator",
+      "liveDemo": "https://adriamontesbetantos.github.io/IT110_PORTFOLIO/Calculator/",
+      "tagImages": {
+        "HTML": {
+          "src": "images/calc-html.jpg",
+          "alt": "HTML markup of the Interactive JavaScript Calculator"
+        },
+        "CSS": {
+          "src": "images/calc-css.jpg",
+          "alt": "CSS styling of the Interactive JavaScript Calculator"
+        },
+        "JavaScript": {
+          "src": "images/calc-js.jpg",
+          "alt": "JavaScript logic of the Interactive JavaScript Calculator"
+        }
+      },
+      "highlights": [
+        "Basic arithmetic: add, subtract, multiply, and divide",
+        "Decimal support and a clear button",
+        "Division-by-zero error handling"
+      ]
+    },
+    {
+      "title": "Employee Management System",
+      "description": "A console-based CRUD application in C featuring structured employee records, search/update/delete operations, and persistent data storage using file handling.",
+      "image": "images/emp-default.jpg",
+      "imageAlt": "Placeholder image for the Employee Management System project",
+      "technologies": [
+        "C",
+        "Structs",
+        "File Handling"
+      ],
+      "link": "https://github.com/adriamontesbetantos/IT110_PORTFOLIO/blob/main/Employee%20Management%20System.c",
+      "tagImages": {
+        "C": "images/emp-c.jpg",
+        "Structs": "images/emp-structs.jpg",
+        "File Handling": "images/emp-filehandling.jpg"
+      },
+      "highlights": [
+        "Add, view, search, update, and delete employee records",
+        "Structured records built with C structs",
+        "Data saved between runs using file handling"
+      ]
+    }
+  ]
+}
